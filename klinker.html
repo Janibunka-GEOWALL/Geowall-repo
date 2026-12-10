@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Klinker in AR | GEOWALL®</title>
+<meta name="theme-color" content="#F2F0EB">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<!-- Google model-viewer (bundled in lib/): 3D viewer + AR on iPhone (Quick Look) and Android (Scene Viewer / WebXR) -->
+<script type="module" src="lib/model-viewer.min.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="GEOWALL AR home"><img src="assets/logo.png" alt="GEOWALL®" width="2123" height="412"></a>
+    <span class="tagline">AR viewer</span>
+  </div>
+</header>
+
+<main>
+  <div class="wrap title">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All products</a><span aria-hidden="true">/</span><span>Klinker</span></nav>
+    <h1>Klinker</h1>
+    <p class="subtitle">GEOWALL® paver · 210 × 105 × 80 mm</p>
+  </div>
+
+  <section class="wrap detail">
+    <div>
+      <div class="viewer">
+        <model-viewer id="mv"
+          src="models/klinker.glb"
+          alt="3D model of the GEOWALL klinker paving stone"
+          ar
+          ar-modes="webxr scene-viewer quick-look"
+          ar-placement="floor"
+          ar-scale="auto"
+          camera-controls
+          touch-action="pan-y"
+          auto-rotate
+          auto-rotate-delay="1500"
+          rotation-per-second="18deg"
+          camera-orbit="35deg 65deg auto"
+          shadow-intensity="1.1"
+          shadow-softness="0.8"
+          environment-image="neutral"
+          exposure="1.05"
+          interaction-prompt="auto">
+          <button slot="ar-button" class="ar-btn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="m3 7 9 5 9-5M12 12v10"/></svg>
+            View in your space
+          </button>
+        </model-viewer>
+        <span class="hint">Drag to rotate · pinch to zoom</span>
+      </div>
+
+      <div class="qr-box" id="qrBox">
+        <div id="qr" aria-label="QR code to open this page on your phone"></div>
+        <div><b>Open on your phone</b><p>Scan this code with your phone camera to place the klinker in your own space with AR.</p></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="strata small" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <h2 class="h-md">How to place it</h2>
+      <ol class="steps">
+        <li>Tap <b>View in your space</b>.</li>
+        <li>Slowly move your phone so the camera can find the floor or a table.</li>
+        <li>The klinker appears at its real size. Drag to move it, twist with two fingers to rotate.</li>
+      </ol>
+
+      <div class="facts">
+        <div class="fact"><b>210×105×80</b><span>mm</span></div>
+        <div class="fact"><b>≈ 3.7 kg</b><span>Per stone</span></div>
+        <div class="fact"><b>45</b><span>Stones per m²</span></div>
+        <div class="fact"><b>NEN-EN 1338</b><span>Requirements</span></div>
+      </div>
+
+      <p class="muted" style="margin-top:22px">A circular paving stone made with locally sourced dredged sediment, in the familiar size of a standard Dutch paver.</p>
+      <a class="btn line" href="index.html">← All products</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="tag">GEOWALL® – from dredged material to building block</div>
+    <p>GEOWALL Solutions · Schaardijk 211 · 3063 NH Rotterdam</p>
+  </div>
+</footer>
+
+<script src="lib/qrcode.js"></script>
+<script src="ar.js"></script>
+</body>
+</html>
