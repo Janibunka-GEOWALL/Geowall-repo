@@ -1,5 +1,3 @@
-// AR page helper: shows the sticky AR button on phones that support AR,
-// and a "scan to open on your phone" QR code on desktop.
 (function () {
   var mv = document.getElementById('mv');
   var qrBox = document.getElementById('qrBox');

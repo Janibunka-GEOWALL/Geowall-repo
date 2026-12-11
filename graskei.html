@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Graskei in AR | GEOWALL®</title>
+<meta name="theme-color" content="#f3efe8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#2a3811" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Arimo:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+
+<script type="module" src="lib/model-viewer.min.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="GEOWALL AR home"><picture><source srcset="assets/Geowall%20Logo%20-%20gw.png" media="(prefers-color-scheme: dark)"><img src="assets/logo.png" alt="GEOWALL®" width="2123" height="412"></picture></a>
+    <span class="tagline">AR viewer</span>
+  </div>
+</header>
+
+<main>
+  <div class="wrap title">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All products</a><span aria-hidden="true">/</span><span>Graskei</span></nav>
+    <h1>Graskei</h1>
+  </div>
+
+  <section class="wrap detail">
+    <div class="viewer-col">
+      <div class="viewer">
+        <model-viewer id="mv"
+          src="models/graskei.glb"
+          alt="3D model of the GEOWALL graskei grass paver"
+          ar
+          ar-modes="webxr scene-viewer quick-look"
+          ar-placement="floor"
+          ar-scale="fixed"
+          camera-controls
+          touch-action="pan-y"
+          auto-rotate
+          auto-rotate-delay="1500"
+          rotation-per-second="18deg"
+          camera-orbit="35deg 65deg auto"
+          shadow-intensity="1.1"
+          shadow-softness="0.8"
+          environment-image="neutral"
+          exposure="1.05"
+          interaction-prompt="auto">
+          <button slot="ar-button" class="ar-btn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="m3 7 9 5 9-5M12 12v10"/></svg>
+            View in your space
+          </button>
+        </model-viewer>
+        <span class="hint">Drag to rotate · pinch to zoom</span>
+      </div>
+
+      <div class="qr-box" id="qrBox">
+        <div id="qr" aria-label="QR code to open this page on your phone"></div>
+        <div><b>Open on your phone</b><p>Scan this code with your phone camera to place the graskei in your own space with AR.</p></div>
+      </div>
+    </div>
+
+    <div>
+      <h2 class="h-md">How to place it</h2>
+      <ol class="steps">
+        <li>Tap <b>View in your space</b>.</li>
+        <li>Slowly move your phone so the camera can find the floor or a table.</li>
+        <li>The graskei appears at its real size. Drag to move it, twist with two fingers to rotate.</li>
+      </ol>
+
+      <div class="facts">
+        <div class="fact"><b>215×115×100</b><span>mm</span></div>
+        <div class="fact"><b>4.6 kg</b><span>Per stone</span></div>
+        <div class="fact"><b>41</b><span>Stones per m²</span></div>
+        <div class="fact"><b>NEN-EN 1338</b><span>Requirements</span></div>
+      </div>
+
+      <p class="muted" style="margin-top:22px">A grass pavement stone for paths, driveways and parking areas, made mainly from sediment in a mottled brown/grey colour. Its open shape lets grass grow between the stones and lets water drain through.</p>
+      <a class="btn line back" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>All products</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="tag">GEOWALL® – from dredged material to building block</div>
+  </div>
+  <div class="foot-line"></div>
+  <div class="wrap cols">
+    <address>GEOWALL Solutions<br>Schaardijk 211<br>3063 NH Rotterdam</address>
+    <a class="privacy" href="https://www.vanoord.com/en/privacy-and-cookie-statement/" target="_blank" rel="noopener">Our privacy and cookie statement</a>
+    <div class="soc">
+      <a href="https://www.instagram.com/geowallbv/" target="_blank" rel="noopener" aria-label="GEOWALL on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16.3" cy="7.7" r="1.1" fill="currentColor"/></svg></a>
+      <a href="https://www.facebook.com/people/geowallbv/61582061018966/" target="_blank" rel="noopener" aria-label="GEOWALL on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.4 21v-7.2h2.4l.4-2.9h-2.8V9.1c0-.8.3-1.4 1.4-1.4h1.5V5.1c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.2H8v2.9h2.5V21z"/></svg></a>
+      <a href="https://nl.linkedin.com/company/geowall" target="_blank" rel="noopener" aria-label="GEOWALL on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.2 9.3h2.7V18H6.2zM7.6 5a1.6 1.6 0 1 1 0 3.2 1.6 1.6 0 0 1 0-3.2zM10.6 9.3h2.6v1.2c.4-.7 1.3-1.4 2.6-1.4 2.8 0 3.3 1.8 3.3 4.2V18h-2.7v-4.2c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2V18h-2.7z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script src="lib/qrcode.js"></script>
+<script src="ar.js"></script>
+</body>
+</html>
